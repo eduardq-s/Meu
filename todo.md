@@ -12,4 +12,5 @@
 - [x] Design responsivo com referências à lua
 - [x] Página de configurações para GitHub
 - [ ] Testes de funcionalidade básica
+- [x] Alterar título de "Banco de Poemas" para "Meus Poemas"
 

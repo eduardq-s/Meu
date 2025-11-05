@@ -54,8 +54,8 @@ export default function Login() {
             <div className="mb-4 p-3 bg-yellow-400 rounded-full">
               <Moon className="w-8 h-8 text-slate-900" />
             </div>
-            <h1 className="text-3xl font-bold text-white text-center">
-              Banco de Poemas
+            <h1 className="text-3xl font-bold text-white">
+              Meus Poemas
             </h1>
             <p className="text-slate-400 text-sm mt-2 text-center">
               Eduardo
@@ -80,6 +80,7 @@ export default function Login() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 disabled={isLoading}
+                autoComplete="current-password"
                 className="bg-slate-700 border-slate-600 text-white placeholder-slate-500 focus:border-yellow-400"
               />
             </div>

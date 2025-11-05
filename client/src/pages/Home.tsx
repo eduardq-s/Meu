@@ -110,7 +110,7 @@ export default function Home() {
           <div className="flex items-center gap-3">
             <Moon className="w-8 h-8 text-yellow-400" />
             <div>
-              <h1 className="text-2xl font-bold text-white">Banco de Poemas</h1>
+              <h1 className="text-2xl font-bold text-white">Meus Poemas</h1>
               <p className="text-sm text-slate-400">Eduardo</p>
             </div>
           </div>
@@ -254,7 +254,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="border-t border-slate-700 bg-slate-800/50 mt-12 py-6">
         <div className="max-w-6xl mx-auto px-4 text-center text-slate-400 text-sm">
-          <p>Banco de Poemas de Eduardo - Sob a luz da Lua 🌙</p>
+          <p>Meus Poemas de Eduardo - Sob a luz da Lua 🌙</p>
         </div>
       </footer>
     </div>

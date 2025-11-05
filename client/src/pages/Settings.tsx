@@ -83,7 +83,7 @@ export default function Settings() {
           <div className="flex items-center gap-3">
             <Moon className="w-8 h-8 text-yellow-400" />
             <div>
-              <h1 className="text-2xl font-bold text-white">Configurações</h1>
+              <h1 className="text-2xl font-bold text-white">Configurações - Meus Poemas</h1>
               <p className="text-sm text-slate-400">Eduardo</p>
             </div>
           </div>
