@@ -13,4 +13,5 @@
 - [x] Página de configurações para GitHub
 - [ ] Testes de funcionalidade básica
 - [x] Alterar título de "Banco de Poemas" para "Meus Poemas"
+- [x] Adicionar opção de mostrar/ocultar senha
 
