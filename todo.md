@@ -14,4 +14,7 @@
 - [ ] Testes de funcionalidade básica
 - [x] Alterar título de "Banco de Poemas" para "Meus Poemas"
 - [x] Adicionar opção de mostrar/ocultar senha
+- [x] Remover página de configurações de GitHub
+- [x] Remover rota de Settings do App.tsx
+- [x] Exportar arquivos em formato .zip
 

@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
-import { Moon, LogOut, Plus, Trash2, Edit2, Settings } from 'lucide-react';
+import { Moon, LogOut, Plus, Trash2, Edit2 } from 'lucide-react';
 import { toast } from 'sonner';
 
 interface Poem {
@@ -114,24 +114,14 @@ export default function Home() {
               <p className="text-sm text-slate-400">Eduardo</p>
             </div>
           </div>
-          <div className="flex gap-2">
-            <Button
-              onClick={() => setLocation('/settings')}
-              variant="outline"
-              className="border-slate-600 text-slate-300 hover:bg-slate-700"
-            >
-              <Settings className="w-4 h-4 mr-2" />
-              Configurações
-            </Button>
-            <Button
-              onClick={handleLogout}
-              variant="outline"
-              className="border-slate-600 text-slate-300 hover:bg-slate-700"
-            >
-              <LogOut className="w-4 h-4 mr-2" />
-              Sair
-            </Button>
-          </div>
+          <Button
+            onClick={handleLogout}
+            variant="outline"
+            className="border-slate-600 text-slate-300 hover:bg-slate-700"
+          >
+            <LogOut className="w-4 h-4 mr-2" />
+            Sair
+          </Button>
         </div>
       </header>
 
